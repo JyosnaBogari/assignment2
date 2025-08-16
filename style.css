@@ -1,0 +1,189 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Libre Baskerville", serif;
+}
+
+body {
+    background: linear-gradient(to right, #dbeafe, #f0f9ff);
+    
+}
+
+h1,h3{
+    display: flex;
+    justify-content: center;
+    color: blueviolet;
+    padding: 20px;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+    font-size: 30px;
+    margin: 0 auto;
+}
+
+nav ul li a {
+    display: flex;
+    text-decoration: none;
+    color: crimson;
+
+}
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+thead {
+    background-color: #4CAF50;
+    color: white;
+}
+
+th,
+td {
+    padding: 12px 15px;
+    text-align: left;
+
+}
+
+tbody tr:hover {
+    background-color: #f5f5f5;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+img {
+    width: 80%;
+    height: 50%;
+    display: block;
+    margin: 0 auto;
+    border-radius: 20px;
+}
+
+form {
+
+    background-color: greenyellow;
+    padding: 20px;
+    border: 1px solid black;
+    max-width: 500px;
+    margin: 20px auto;
+    color: black;
+}
+
+label,
+input {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+input {
+    padding: 15px;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 10px;
+}
+.icons {
+  text-align: center;
+  margin: 20px 0;
+  
+}
+.icons ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px; 
+ 
+}
+
+.icons ul li {
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+  color: #555; 
+  width: 36px;
+  height: 36px;
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+.icons ul li:hover {
+  color: #ff4081; 
+  transform: scale(1.2);
+  
+}
+
+.icons ul li svg {
+  width: 24px;
+  height: 24px;
+
+}
+/* Dark Mode Styles */
+.dark-mode {
+    background: linear-gradient(to right, #1e293b, #0f172a);
+    color: white;
+}
+
+.dark-mode h1,
+.dark-mode h3 {
+    color: #facc15; /* Yellow accent */
+}
+
+.dark-mode nav ul li a {
+    color: #93c5fd; /* Light blue links */
+}
+
+.dark-mode table {
+    background-color: #334155;
+    color: white;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.dark-mode thead {
+    background-color: #1d4ed8; /* Blue header */
+}
+
+.dark-mode tbody tr:nth-child(even) {
+    background-color: #475569;
+}
+
+.dark-mode form {
+    background-color: #374151;
+    color: white;
+    border: 1px solid #facc15;
+}
+
+.dark-mode input {
+    background-color: #1e293b;
+    color: white;
+    border: 1px solid #facc15;
+}
+
+.dark-mode .icons ul li {
+    color: #e2e8f0;
+}
+
+.dark-mode .icons ul li:hover {
+    color: #facc15;
+}
+.center-btn {
+  display: block;
+  margin: 20px auto;   /* centers button */
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  background: crimson;
+  color: white;
+  cursor: pointer;
+}
+
